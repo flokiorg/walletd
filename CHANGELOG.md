@@ -9,7 +9,7 @@
 
 ### Fixed
 
-- Builds with Go 1.26.12 and `golang.org/x/net` v0.65.0, which closes the reachable vulnerabilities in Go 1.26.8 and the older `x/net`.
+- Builds with Go 1.26.12 and `golang.org/x/net` v0.65.0, which closes the reachable vulnerabilities in Go 1.26.8 and the older `x/net`. (#10)
 
 ## [0.2.3]
 
