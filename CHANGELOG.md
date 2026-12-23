@@ -1,11 +1,15 @@
 # Changelog
 
-## [0.2.4-rc.1]
+## [0.2.4]
 
 ### Changed
 
-- Updates `go-flokicoin` to v0.26.4-rc.1 and `flokicoin-neutrino` to
-  v0.17.3-rc.1, taking the latest Flokicoin libraries. (#9)
+- Updates `go-flokicoin` to v0.26.4 and `flokicoin-neutrino` to
+  v0.17.3, taking the latest Flokicoin libraries. (#9)
+
+### Fixed
+
+- Builds with Go 1.26.12 and `golang.org/x/net` v0.65.0, which closes the reachable vulnerabilities in Go 1.26.8 and the older `x/net`. (#10)
 
 ## [0.2.3]
 
